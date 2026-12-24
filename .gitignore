@@ -1,0 +1,16 @@
+# Keep exported cards, local photos and backups out of Git.
+*.html
+!index.html
+*.jpg
+!tree.jpg
+!gallery.jpg
+*.jpeg
+*.png
+*.heic
+*.webp
+*.avif
+*.gif
+*.zip
+.env*
+.DS_Store
+Thumbs.db
